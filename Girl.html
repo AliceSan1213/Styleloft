@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สินค้าผู้หญิง - StyleLof</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">👕 StyleLoft</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                <li class="nav-item"><a class="nav-link" href="Boy.html">Boy</a></li>
+                <li class="nav-item"><a class="nav-link" href="Girl.html">Girl</a></li>
+                <li class="nav-item"><a class="nav-link" href="exclusive.html">Exclusive Reserve</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+               <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+<li class="nav-item"><a class="nav-link" href="index.html#blog">Blog</a></li>               
+ <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownLang" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-globe"></i> Thai
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark" aria-labelledby="navbarDropdownLang">
+                        <li><a class="dropdown-item active" href="#" data-lang="th">🇹🇭 ไทย (Thai)</a></li>
+                        <li><a class="dropdown-item" href="#" data-lang="en">🇺🇸 English (English)</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSearch" aria-controls="offcanvasSearch">
+                        <i class="bi bi-search"></i>
+                    </a>
+                </li>
+                <li class="nav-item position-relative"> 
+                    <a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCart" aria-controls="offcanvasCart">
+                        <i class="bi bi-cart"></i>
+                    </a>
+                    <span id="cart-item-count-badge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none" style="font-size: 0.6em;">0</span>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="profileDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-person-circle"></i>
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark" aria-labelledby="profileDropdown">
+                        <li><a class="dropdown-item" href="login.html">เข้าสู่ระบบ (Login)</a></li>
+                        <li><a class="dropdown-item" href="register.html">สมัครสมาชิก (Register)</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <main class="container py-5 shop-page-main">
+
+        <div class="product-page-header mb-4">
+            <p class="breadcrumb-nav text-muted mb-1">MCShop / ผู้หญิง</p>
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="product-category-title fw-bold m-0">สินค้าทั้งหมด</h1>
+<p class="item-count text-muted m-0">
+    <span id="product-list-count">36</span> รายการ
+</p>
+            </div>
+        </div>
+
+        <div class="product-toolbar d-flex justify-content-between align-items-center mb-4">
+            <button class="btn btn-outline-dark btn-sm me-2" id="filter-toggle" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasFilter" aria-controls="offcanvasFilter">
+                <i class="bi bi-funnel me-1"></i> ตัวกรอง
+            </button>
+
+            <div class="dropdown">
+                <button class="btn btn-outline-dark btn-sm dropdown-toggle" type="button" id="sortDropdown"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                    ล่าสุด
+                </button>
+                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="sortDropdown">
+                    <li><a class="dropdown-item" href="#">ล่าสุด</a></li>
+                    <li><a class="dropdown-item" href="#">ราคา: น้อยไปมาก</a></li>
+                    <li><a class="dropdown-item" href="#">ราคา: มากไปน้อย</a></li>
+                    <li><a class="dropdown-item" href="#">ขายดี</a></li>
+                </ul>
+            </div>
+        </div>
+   <div class="row g-4 product-listing-grid">
+
+    <div class="col-md-3">
+        <div class="card product-card" 
+             data-product-id="g1" 
+             data-product-name="เสื้อคลุมขนแกะ" 
+             data-product-price="743" 
+             data-product-image="girl/เสื้อผู้หญิง/เสื้อคลุมขนแกะ.jpg">
+            <div class="discount-badge">-25%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/เสื้อผู้หญิง/เสื้อคลุมขนแกะ.jpg" class="card-img-top" alt="เสื้อคลุมขนแกะ">
+            <div class="card-body">
+                <h5 class="card-title">เสื้อคลุมขนแกะ</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5</span><span class="sold-count"> • ขายแล้ว 950</span></div>
+                <div class="price-container"><span class="price-sale">฿743</span><span class="price-original"><del>฿990</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" 
+             data-product-id="g2" 
+             data-product-name="เสื้อแขนยาวแต่งระบาย" 
+             data-product-price="502" 
+             data-product-image="girl/เสื้อผู้หญิง/เสื้อแขนยาวแต่งระบาย.jpg">
+            <div class="discount-badge">-15%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/เสื้อผู้หญิง/เสื้อแขนยาวแต่งระบาย.jpg" class="card-img-top" alt="เสื้อแขนยาวแต่งระบาย">
+            <div class="card-body"><h5 class="card-title">เสื้อแขนยาวแต่งระบาย</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i> 3.0</span><span class="sold-count"> • ขายแล้ว 680</span></div>
+                <div class="price-container"><span class="price-sale">฿502</span><span class="price-original"><del>฿590</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" 
+             data-product-id="g3" 
+             data-product-name="เสื้อฮู้ดดี้ลายเกาหลี" 
+             data-product-price="534" 
+             data-product-image="girl/เสื้อผู้หญิง/เสื้อฮู้ดดี้ลายเกาหลี.jpg">
+            <div class="discount-badge">-40%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/เสื้อผู้หญิง/เสื้อฮู้ดดี้ลายเกาหลี.jpg" class="card-img-top" alt="เสื้อฮู้ดดี้ลายเกาหลี">
+            <div class="card-body"><h5 class="card-title">เสื้อฮู้ดดี้ลายเกาหลี</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5</span><span class="sold-count"> • ขายแล้ว 1,120</span></div>
+                <div class="price-container"><span class="price-sale">฿534</span><span class="price-original"><del>฿890</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" 
+             data-product-id="b4" 
+             data-product-name="เสื้อเชิ้ตแขนยาว" 
+             data-product-price="552" 
+             data-product-image="boy/เสื้อผู้ชาย/เสื้อเชิ้ตแขนยาว.jpg">
+            <div class="discount-badge">-20%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="boy/เสื้อผู้ชาย/เสื้อเชิ้ตแขนยาว.jpg" class="card-img-top" alt="เสื้อเชิ้ตแขนยาว">
+            <div class="card-body"><h5 class="card-title">เสื้อเชิ้ตแขนยาว</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> 4.0</span><span class="sold-count"> • ขายแล้ว 750</span></div>
+                <div class="price-container"><span class="price-sale">฿552</span><span class="price-original"><del>฿690</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g5" data-product-name="เสื้อเกาะอกผ้าลูกไม้" data-product-price="405" data-product-image="girl/เสื้อผู้หญิง/เสื้อเกาะอกผ้าลูกไม้.jpg">
+            <div class="discount-badge">-10%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/เสื้อผู้หญิง/เสื้อเกาะอกผ้าลูกไม้.jpg" class="card-img-top" alt="เสื้อเกาะอกผ้าลูกไม้">
+            <div class="card-body"><h5 class="card-title">เสื้อเกาะอกผ้าลูกไม้</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i> 3.5</span><span class="sold-count"> • ขายแล้ว 320</span></div>
+                <div class="price-container"><span class="price-sale">฿405</span><span class="price-original"><del>฿450</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g6" data-product-name="เสื้อเดรสคอวี" data-product-price="514" data-product-image="girl/เสื้อผู้หญิง/เสื้อเดรสคอวี.jpg">
+            <div class="discount-badge">-35%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/เสื้อผู้หญิง/เสื้อเดรสคอวี.jpg" class="card-img-top" alt="เสื้อเดรสคอวี">
+            <div class="card-body"><h5 class="card-title">เสื้อเดรสคอวี</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5</span><span class="sold-count"> • ขายแล้ว 1,400</span></div>
+                <div class="price-container"><span class="price-sale">฿514</span><span class="price-original"><del>฿790</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g7" data-product-name="เสื้อคาร์ดิแกนไหมพรม" data-product-price="612" data-product-image="girl/เสื้อผู้หญิง/เสื้อคาร์ดิแกนไหมพรม.jpg">
+            <div class="discount-badge">-28%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/เสื้อผู้หญิง/เสื้อคาร์ดิแกนไหมพรม.jpg" class="card-img-top" alt="เสื้อคาร์ดิแกนไหมพรม">
+            <div class="card-body"><h5 class="card-title">เสื้อคาร์ดิแกนไหมพรม</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> 4.0</span><span class="sold-count"> • ขายแล้ว 980</span></div>
+                <div class="price-container"><span class="price-sale">฿612</span><span class="price-original"><del>฿850</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g8" data-product-name="เสื้อแขนยาวผ้าไหม" data-product-price="1135" data-product-image="girl/เสื้อผู้หญิง/เสื้อแขนยาวผ้าไหม.jpg">
+            <div class="discount-badge">-12%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/เสื้อผู้หญิง/เสื้อแขนยาวผ้าไหม.jpg" class="card-img-top" alt="เสื้อแขนยาวผ้าไหม">
+            <div class="card-body"><h5 class="card-title">เสื้อแขนยาวผ้าไหม</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i> 3.5</span><span class="sold-count"> • ขายแล้ว 450</span></div>
+                <div class="price-container"><span class="price-sale">฿1,135</span><span class="price-original"><del>฿1,290</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g9" data-product-name="กางเกงขากระบอก" data-product-price="893" data-product-image="girl/กางเกงผู้หญิงอื่นฯ/กางเกงขากระบอก.jpg">
+            <div class="discount-badge">-25%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางเกงผู้หญิงอื่นฯ/กางเกงขากระบอก.jpg" class="card-img-top" alt="กางเกงขากระบอก">
+            <div class="card-body"><h5 class="card-title">กางเกงขากระบอก</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> 5.0</span><span class="sold-count"> • ขายแล้ว 2,200</span></div>
+                <div class="price-container"><span class="price-sale">฿893</span><span class="price-original"><del>฿1,190</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g10" data-product-name="กางเกงผ้าลินิน" data-product-price="462" data-product-image="girl/กางเกงผู้หญิงอื่นฯ/กางเกงผ้าลินิน.jpg">
+            <div class="discount-badge">-33%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางเกงผู้หญิงอื่นฯ/กางเกงผ้าลินิน.jpg" class="card-img-top" alt="กางเกงผ้าลินิน">
+            <div class="card-body"><h5 class="card-title">กางเกงผ้าลินิน</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> 4.0</span><span class="sold-count"> • ขายแล้ว 3,500</span></div>
+                <div class="price-container"><span class="price-sale">฿462</span><span class="price-original"><del>฿690</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g11" data-product-name="กางเกงผ้าพลิ้ว" data-product-price="495" data-product-image="girl/กางเกงผู้หญิงอื่นฯ/กางเกงผ้าพลิ้ว.jpg">
+            <div class="discount-badge">-10%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางเกงผู้หญิงอื่นฯ/กางเกงผ้าพลิ้ว.jpg" class="card-img-top" alt="กางเกงผ้าพลิ้ว">
+            <div class="card-body"><h5 class="card-title">กางเกงผ้าพลิ้ว</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5</span><span class="sold-count"> • ขายแล้ว 1,900</span></div>
+                <div class="price-container"><span class="price-sale">฿495</span><span class="price-original"><del>฿550</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g12" data-product-name="กางเกงแทร็ก" data-product-price="616" data-product-image="girl/กางเกงผู้หญิงอื่นฯ/กางเกงแทร็ก.jpg">
+            <div class="discount-badge">-22%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางเกงผู้หญิงอื่นฯ/กางเกงแทร็ก.jpg" class="card-img-top" alt="กางเกงแทร็ก">
+            <div class="card-body"><h5 class="card-title">กางเกงแทร็ก</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> 4.0</span><span class="sold-count"> • ขายแล้ว 1,300</span></div>
+                <div class="price-container"><span class="price-sale">฿616</span><span class="price-original"><del>฿790</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g13" data-product-name="กางเกงเลกกิ้ง" data-product-price="369" data-product-image="girl/กางเกงผู้หญิงอื่นฯ/กางเกงเลกกิ้ง.jpg">
+            <div class="discount-badge">-18%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางเกงผู้หญิงอื่นฯ/กางเกงเลกกิ้ง.jpg" class="card-img-top" alt="กางเกงเลกกิ้ง">
+            <div class="card-body"><h5 class="card-title">กางเกงเลกกิ้ง</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5</span><span class="sold-count"> • ขายแล้ว 4,200</span></div>
+                <div class="price-container"><span class="price-sale">฿369</span><span class="price-original"><del>฿450</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g14" data-product-name="กางเกงทรงสลิม" data-product-price="763" data-product-image="girl/กางเกงผู้หญิงอื่นฯ/กางเกงทรงสลิม.jpg">
+            <div class="discount-badge">-30%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางเกงผู้หญิงอื่นฯ/กางเกงทรงสลิม.jpg" class="card-img-top" alt="กางเกงทรงสลิม">
+            <div class="card-body"><h5 class="card-title">กางเกงทรงสลิม</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> 4.0</span><span class="sold-count"> • ขายแล้ว 980</span></div>
+                <div class="price-container"><span class="price-sale">฿763</span><span class="price-original"><del>฿1,090</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="b15" data-product-name="กางเกงชิโน" data-product-price="1062" data-product-image="boy/เสื้อผู้ชาย/กางเกงผู้ชายอื่นฯ/กางเกงชิโน.jpg">
+            <div class="discount-badge">-10%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="boy/เสื้อผู้ชาย/กางเกงผู้ชายอื่นฯ/กางเกงชิโน.jpg" class="card-img-top" alt="กางเกงชิโน">
+            <div class="card-body"><h5 class="card-title">กางเกงชิโน</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5</span><span class="sold-count"> • ขายแล้ว 1,800</span></div>
+                <div class="price-container"><span class="price-sale">฿1,062</span><span class="price-original"><del>฿1,180</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g16" data-product-name="กางเกงยีนส์ขาสั้น" data-product-price="436" data-product-image="girl/กางยีนส์ผู้หญิง/กางเกงยีนส์ขาสั้น.jpg">
+            <div class="discount-badge">-33%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางยีนส์ผู้หญิง/กางเกงยีนส์ขาสั้น.jpg" class="card-img-top" alt="กางเกงยีนส์ขาสั้น">
+            <div class="card-body"><h5 class="card-title">กางเกงยีนส์ขาสั้น</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i> 3.0</span><span class="sold-count"> • ขายแล้ว 900</span></div>
+                <div class="price-container"><span class="price-sale">฿436</span><span class="price-original"><del>฿650</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g17" data-product-name="กางเกงยีนส์ผ้าฟอก" data-product-price="1352" data-product-image="girl/กางยีนส์ผู้หญิง/กางเกงยีนส์ผ้าฟอก.jpg">
+            <div class="discount-badge">-20%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางยีนส์ผู้หญิง/กางเกงยีนส์ผ้าฟอก.jpg" class="card-img-top" alt="กางเกงยีนส์ผ้าฟอก">
+            <div class="card-body"><h5 class="card-title">กางเกงยีนส์ผ้าฟอก</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5</span><span class="sold-count"> • ขายแล้ว 1,100</span></div>
+                <div class="price-container"><span class="price-sale">฿1,352</span><span class="price-original"><del>฿1,690</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g18" data-product-name="กางเกงขาม้า" data-product-price="842" data-product-image="girl/กางยีนส์ผู้หญิง/กางเกงขาม้า.jpg">
+            <div class="discount-badge">-15%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางยีนส์ผู้หญิง/กางเกงขาม้า.jpg" class="card-img-top" alt="กางเกงขาม้า">
+            <div class="card-body"><h5 class="card-title">กางเกงขาม้า</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> 4.0</span><span class="sold-count"> • ขายแล้ว 750</span></div>
+                <div class="price-container"><span class="price-sale">฿842</span><span class="price-original"><del>฿990</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g19" data-product-name="กางเกงยีนส์ทรงสกินนี่" data-product-price="1043" data-product-image="girl/กางยีนส์ผู้หญิง/กางเกงยีนส์ทรงสกินนี่.jpg">
+            <div class="discount-badge">-25%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางยีนส์ผู้หญิง/กางเกงยีนส์ทรงสกินนี่.jpg" class="card-img-top" alt="กางเกงยีนส์ทรงสกินนี่">
+            <div class="card-body"><h5 class="card-title">กางเกงยีนส์ทรงสกินนี่</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5</span><span class="sold-count"> • ขายแล้ว 2,500</span></div>
+                <div class="price-container"><span class="price-sale">฿1,043</span><span class="price-original"><del>฿1,390</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g20" data-product-name="กางเกงยีนส์ขากระบอก" data-product-price="1043" data-product-image="girl/กางยีนส์ผู้หญิง/กางเกงยีนส์ขากระบอก.jpg">
+            <div class="discount-badge">-30%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางยีนส์ผู้หญิง/กางเกงยีนส์ขากระบอก.jpg" class="card-img-top" alt="กางเกงยีนส์ขากระบอก">
+            <div class="card-body"><h5 class="card-title">กางเกงยีนส์ขากระบอก</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> 4.0</span><span class="sold-count"> • ขายแล้ว 1,800</span></div>
+                <div class="price-container"><span class="price-sale">฿1,043</span><span class="price-original"><del>฿1,490</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g21" data-product-name="กางเกงยีนส์ขาเดฟ" data-product-price="1032" data-product-image="girl/กางยีนส์ผู้หญิง/กางเกงยีนส์ขาเดฟ.jpg">
+            <div class="discount-badge">-20%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางยีนส์ผู้หญิง/กางเกงยีนส์ขาเดฟ.jpg" class="card-img-top" alt="กางเกงยีนส์ขาเดฟ">
+            <div class="card-body"><h5 class="card-title">กางเกงยีนส์ขาเดฟ</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5</span><span class="sold-count"> • ขายแล้ว 1,300</span></div>
+                <div class="price-container"><span class="price-sale">฿1,032</span><span class="price-original"><del>฿1,290</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="g22" data-product-name="กางเกงยีนส์ทรงตรง" data-product-price="1431" data-product-image="girl/กางเกงยีนส์ผู้หญิง/กางเกงยีนส์ทรงตรง.jpg">
+            <div class="discount-badge">-10%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="girl/กางเกงผู้หญิงอื่นฯ/กางเกงชิโน.jpg" class="card-img-top" alt="กางเกงยีนส์ทรงตรง">
+            <div class="card-body"><h5 class="card-title">กางเกงยีนส์ทรงตรง</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i> 4.0</span><span class="sold-count"> • ขายแล้ว 950</span></div>
+                <div class="price-container"><span class="price-sale">฿1,431</span><span class="price-original"><del>฿1,590</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="b23" data-product-name="กระเป๋าเดินทาง" data-product-price="2793" data-product-image="boy/เสื้อผู้ชาย/กระเป๋า/กระเป๋าเดินทาง.png">
+            <div class="discount-badge">-30%</div>
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="boy/เสื้อผู้ชาย/กระเป๋า/กระเป๋าเดินทาง.png" class="card-img-top" alt="กระเป๋าเดินทาง">
+            <div class="card-body"><h5 class="card-title">กระเป๋าเดินทาง</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> 5.0</span><span class="sold-count"> • ขายแล้ว 800</span></div>
+                <div class="price-container"><span class="price-sale">฿2,793</span><span class="price-original"><del>฿3,990</del></span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card product-card" data-product-id="b24" data-product-name="กระเป๋าผ้าแคนวาส" data-product-price="300" data-product-image="boy/เสื้อผู้ชาย/กระเป๋า/กระเป๋าผ้าแคนวาส.jpg">
+            <div class="product-icons"><a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a><a href="#" class="icon-link cart-icon"><i class="bi bi-cart"></i></a></div>
+            <img src="boy/เสื้อผู้ชาย/กระเป๋า/กระเป๋าผ้าแคนวาส.jpg" class="card-img-top" alt="กระเป๋าผ้าแคนวาส">
+            <div class="card-body"><h5 class="card-title">กระเป๋าผ้าแคนวาส</h5>
+                <div class="product-meta"><span class="rating-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5</span><span class="sold-count"> • ขายแล้ว 3,200</span></div>
+                <div class="price-container"><span class="price-sale">฿300</span></div>
+                <button type="button" class="btn btn-warning w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+        </div>
+    </div>
+
+</div>
+        <div class="offcanvas offcanvas-start filter-offcanvas" tabindex="-1" id="offcanvasFilter"
+            aria-labelledby="offcanvasFilterLabel">
+            <div class="offcanvas-header filter-header">
+                <h5 class="offcanvas-title fw-bold" id="offcanvasFilterLabel">ฟิลเตอร์</h5>
+                <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"
+                    aria-label="Close"></button>
+            </div>
+
+            <div class="offcanvas-body filter-body">
+
+                <div class="filter-group">
+                    <div class="d-flex justify-content-between align-items-center filter-group-header"
+                        data-bs-toggle="collapse" data-bs-target="#collapseCategory" aria-expanded="true">
+                        <h6 class="fw-bold m-0">Category</h6>
+                        <i class="bi bi-chevron-down"></i>
+                    </div>
+
+                    <div class="collapse show filter-options" id="collapseCategory">
+
+                        <div class="filter-collapse-item">
+                            <div class="d-flex justify-content-between align-items-center filter-accordion-header collapsed"
+                                data-bs-toggle="collapse" data-bs-target="#collapseNewArrivals" aria-expanded="false"
+                                aria-controls="collapseNewArrivals">
+                                <span>สินค้าใหม่</span>
+                                <i class="bi bi-chevron-right filter-arrow-main"></i>
+                            </div>
+
+                            <div class="collapse filter-options-nested" id="collapseNewArrivals">
+                                <label class="filter-option-checkbox filter-sub-item"><input
+                                        type="checkbox"><span>เสื้อยืดใหม่</span></label>
+                                <label class="filter-option-checkbox filter-sub-item"><input
+                                        type="checkbox"><span>กางเกงยีนส์สีใหม่</span></label>
+                                <label class="filter-option-checkbox filter-sub-item"><input
+                                        type="checkbox"><span>กระเป๋าใหม่</span></label>
+                            </div>
+                        </div>
+                        <div class="filter-collapse-item">
+                            <div class="d-flex justify-content-between align-items-center filter-accordion-header collapsed"
+                                data-bs-toggle="collapse" data-bs-target="#collapseBrand" aria-expanded="false"
+                                aria-controls="collapseBrand">
+                                <span>BRAND</span>
+                                <i class="bi bi-chevron-right filter-arrow-main"></i>
+                            </div>
+                            <div class="collapse filter-options-nested" id="collapseBrand">
+                                <label class="filter-option-checkbox filter-sub-item"><input type="checkbox"><span>Mc
+                                        Jeans</span></label>
+                                <label class="filter-option-checkbox filter-sub-item"><input type="checkbox"><span>Mc
+                                        Lady</span></label>
+                            </div>
+                        </div>
+
+                        <div class="filter-collapse-item">
+                            <div class="d-flex justify-content-between align-items-center filter-accordion-header collapsed"
+                                data-bs-toggle="collapse" data-bs-target="#collapseMen" aria-expanded="false"
+                                aria-controls="collapseMen">
+                                <span>ผู้ชาย</span>
+                                <i class="bi bi-chevron-right filter-arrow-main"></i>
+                            </div>
+                            <div class="collapse filter-options-nested" id="collapseMen">
+                                <label class="filter-option-checkbox filter-sub-item"><input
+                                        type="checkbox"><span>เสื้อเชิ้ตผู้ชาย</span></label>
+                                <label class="filter-option-checkbox filter-sub-item"><input
+                                        type="checkbox"><span>กางเกงยีนส์ชาย</span></label>
+                            </div>
+                        </div>
+
+                        <div class="filter-collapse-item">
+                            <div class="d-flex justify-content-between align-items-center filter-accordion-header collapsed"
+                                data-bs-toggle="collapse" data-bs-target="#collapseWomen" aria-expanded="false"
+                                aria-controls="collapseWomen">
+                                <span>ผู้หญิง</span>
+                                <i class="bi bi-chevron-right filter-arrow-main"></i>
+                            </div>
+                            <div class="collapse filter-options-nested" id="collapseWomen">
+                                <label class="filter-option-checkbox filter-sub-item"><input
+                                        type="checkbox"><span>เสื้อเบลาส์</span></label>
+                                <label class="filter-option-checkbox filter-sub-item"><input
+                                        type="checkbox"><span>กระโปรง</span></label>
+                            </div>
+                        </div>
+
+                        <div class="filter-collapse-item">
+                            <div class="d-flex justify-content-between align-items-center filter-accordion-header collapsed"
+                                data-bs-toggle="collapse" data-bs-target="#collapsePromo" aria-expanded="false"
+                                aria-controls="collapsePromo">
+                                <span>PROMOTIONS</span>
+                                <i class="bi bi-chevron-right filter-arrow-main"></i>
+                            </div>
+                            <div class="collapse filter-options-nested" id="collapsePromo">
+                                <label class="filter-option-checkbox filter-sub-item"><input type="checkbox"><span>ลด
+                                        10-20%</span></label>
+                                <label class="filter-option-checkbox filter-sub-item"><input type="checkbox"><span>ซื้อ
+                                        1 แถม
+                                        1</span></label>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <div class="d-flex justify-content-between align-items-center filter-accordion-header collapsed"
+                        data-bs-toggle="collapse" data-bs-target="#collapseType" aria-expanded="false"
+                        aria-controls="collapseType">
+                        <h6 class="fw-bold m-0">ประเภทสินค้า</h6>
+                        <i class="bi bi-chevron-right filter-arrow-main"></i>
+                    </div>
+                    <div class="collapse filter-options filter-type-grid" id="collapseType">
+
+                        <!-- เสื้อผ้า -->
+                        <label class="filter-option-checkbox filter-grid-item">ฮู้ดดี้ <input type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">แจ็กเก็ต <input type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">ชุดกีฬา <input type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">สเวตเตอร์ <input type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">เสื้อกันหนาว <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">เสื้อเชิ้ต <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">เสื้อยืด <input type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">เสื้อแขนยาว <input
+                                type="checkbox"></label>
+
+                        <!-- กางเกง -->
+                        <label class="filter-option-checkbox filter-grid-item">กางเกงยีนส์ <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">กางเกงขาสั้น <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">กางเกงผ้าสแล็ค <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">กางเกงชิโน <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">กางเกงทรงสลิม <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">กางเกงขากระบอก <input
+                                type="checkbox"></label>
+
+                        <!-- กระเป๋า -->
+                        <label class="filter-option-checkbox filter-grid-item">กระเป๋า <input type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">กระเป๋าสะพายข้าง <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">กระเป๋าคลัทช์ <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">กระเป๋าเป้สะพายหลัง <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">กระเป๋าสตางค์ <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">กระเป๋าผ้า <input
+                                type="checkbox"></label>
+
+                        <!-- รองเท้า -->
+                        <label class="filter-option-checkbox filter-grid-item">รองเท้า <input type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">รองเท้าคัทชู <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">รองเท้าผ้าใบ <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">รองเท้าบูท <input
+                                type="checkbox"></label>
+
+                        <!-- หมวก -->
+                        <label class="filter-option-checkbox filter-grid-item">หมวกนิวยอร์ก <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">หมวกเชฟ <input type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">หมวกกอล์ฟ <input type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">หมวกบัคเก็ต <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">หมวกปีกกว้าง <input
+                                type="checkbox"></label>
+                        <label class="filter-option-checkbox filter-grid-item">หมวกแฟชั่น <input
+                                type="checkbox"></label>
+
+                    </div>
+                </div>
+
+
+                <div class="filter-group">
+                    <div class="d-flex justify-content-between align-items-center filter-accordion-header collapsed"
+                        data-bs-toggle="collapse" data-bs-target="#collapsePrice" aria-expanded="false"
+                        aria-controls="collapsePrice">
+                        <h6 class="fw-bold m-0">ราคา</h6>
+                        <i class="bi bi-chevron-right filter-arrow-main"></i>
+                    </div>
+                    <div class="collapse filter-options-nested" id="collapsePrice">
+
+                        <input type="range" class="form-range custom-range-slider" min="0" max="5000" step="100"
+                            value="0">
+                        <div class="d-flex justify-content-between range-labels">
+                            <span>฿0.00 -</span>
+                            <span>฿100,000.00</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-group-accordion">
+
+                    <div class="filter-collapse-item">
+                        <div class="d-flex justify-content-between align-items-center filter-group-header-accordion collapsed"
+                            data-bs-toggle="collapse" data-bs-target="#collapseColor" aria-expanded="false"
+                            aria-controls="collapseColor">
+                            <h6 class="fw-bold m-0">กลุ่มสี</h6>
+                            <i class="bi bi-chevron-right filter-arrow-main"></i>
+                        </div>
+
+                        <div class="collapse filter-options-nested filter-options-colors" id="collapseColor">
+                            <label class="filter-option-checkbox filter-sub-item filter-swatch-item">
+                                <input type="checkbox"><span>ดำ</span>
+                                <span class="color-swatch-display" style="background-color: #000000;"></span>
+                            </label>
+                            <label class="filter-option-checkbox filter-sub-item filter-swatch-item">
+                                <input type="checkbox"><span>ขาว</span>
+                                <span class="color-swatch-display"
+                                    style="background-color: #ffffff; border: 1px solid #ccc;"></span>
+                            </label>
+                            <label class="filter-option-checkbox filter-sub-item filter-swatch-item">
+                                <input type="checkbox"><span>น้ำเงิน</span>
+                                <span class="color-swatch-display" style="background-color: #0000ff;"></span>
+                            </label>
+                            <label class="filter-option-checkbox filter-sub-item filter-swatch-item">
+                                <input type="checkbox"><span>เขียวขี้ม้า</span>
+                                <span class="color-swatch-display" style="background-color: #8a9a5b;"></span>
+                            </label>
+                            <label class="filter-option-checkbox filter-sub-item filter-swatch-item">
+                                <input type="checkbox"><span>เทา</span>
+                                <span class="color-swatch-display" style="background-color: #808080;"></span>
+                            </label>
+                            <label class="filter-option-checkbox filter-sub-item filter-swatch-item">
+                                <input type="checkbox"><span>แดง</span>
+                                <span class="color-swatch-display" style="background-color: #808080;"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-collapse-item">
+                        <div class="d-flex justify-content-between align-items-center filter-group-header-accordion collapsed"
+                            data-bs-toggle="collapse" data-bs-target="#collapseSize" aria-expanded="false"
+                            aria-controls="collapseSize">
+                            <h6 class="fw-bold m-0">ไซส์</h6>
+                            <i class="bi bi-chevron-right filter-arrow-main"></i>
+                        </div>
+                        <div class="collapse filter-options-nested filter-size-grid" id="collapseSize">
+                            <label class="filter-option-checkbox filter-size-button"><input
+                                    type="checkbox"><span>S</span></label>
+                            <label class="filter-option-checkbox filter-size-button"><input
+                                    type="checkbox"><span>M</span></label>
+                            <label class="filter-option-checkbox filter-size-button"><input
+                                    type="checkbox"><span>L</span></label>
+                            <label class="filter-option-checkbox filter-size-button"><input
+                                    type="checkbox"><span>XL</span></label>
+                            <label class="filter-option-checkbox filter-size-button"><input
+                                    type="checkbox"><span>XXL</span></label>
+                            <label class="filter-option-checkbox filter-size-button"><input type="checkbox"><span>Free
+                                    Size</span></label>
+                        </div>
+                    </div>
+
+                    <div class="filter-collapse-item">
+                        <div class="d-flex justify-content-between align-items-center filter-group-header-accordion collapsed"
+                            data-bs-toggle="collapse" data-bs-target="#collapseGender" aria-expanded="false"
+                            aria-controls="collapseGender">
+                            <h6 class="fw-bold m-0">เพศ</h6>
+                            <i class="bi bi-chevron-right filter-arrow-main"></i>
+                        </div>
+                        <div class="collapse filter-options-nested" id="collapseGender">
+                            <label class="filter-option-checkbox filter-sub-item"><input type="checkbox"><span>ผู้หญิง
+                                    (Woman)</span></label>
+                            <label class="filter-option-checkbox filter-sub-item"><input type="checkbox"><span>ผู้ชาย
+                                    (Man)</span></label>
+                            <label class="filter-option-checkbox filter-sub-item"><input
+                                    type="checkbox"><span>ยูนิเซ็กส์ (Unisex)</span></label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="filter-footer d-flex p-3">
+                    <button class="btn btn-link fw-bold text-dark w-50" data-bs-dismiss="offcanvas">ล้างตัวกรอง</button>
+                    <button class="btn btn-dark fw-bold w-50">ยืนยัน</button>
+                </div>
+            </div>
+    </main>
+    </section>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasCart" aria-labelledby="offcanvasCartLabel">
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title fw-bold" id="offcanvasCartLabel">ตะกร้าสินค้า</h5>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+
+            <div id="offcanvas-cart-items" class="flex-grow-1">
+                <p class="text-muted text-center mt-5" id="empty-cart-message">ตะกร้าสินค้าของคุณว่างเปล่า</p>
+            </div>
+
+            <div id="offcanvas-cart-summary" class="mt-3 border-top pt-3 d-none">
+                <div class="d-flex justify-content-between mb-2">
+                    <span class="small fw-semibold">รวมราคาสินค้า</span>
+                    <span class="small fw-semibold" id="cart-subtotal">฿0</span>
+                </div>
+
+                <a href="checkout.html" id="checkout-button"
+                    class="btn btn-warning w-100 fw-bold mt-2">ยืนยืนไปหน้าชำระเงิน</a>
+            </div>
+        </div>
+    </div>
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasSearch" aria-labelledby="offcanvasSearchLabel">
+
+        <div class="offcanvas-header justify-content-end">
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"
+                style="font-size: 1.5rem;"></button>
+        </div>
+
+        <div class="offcanvas-body search-body-content">
+
+            <div class="input-group mb-5 p-4" style="background-color: #f0f0f0; border-radius: 20px;">
+                <i class="bi bi-search fs-4 text-muted me-3"></i>
+                <input type="text" class="form-control border-0 bg-transparent fs-4 p-0" placeholder="ค้นหา"
+                    aria-label="Search"id="liveSearchInput">
+            </div>
+
+            <h5 class="fw-bold mb-3 ms-2 text-dark">คำค้นหายอดนิยม</h5>
+            <div class="d-flex flex-wrap mb-5 ms-2">
+                <button class="btn btn-outline-secondary btn-sm me-2 mb-2">เดรสสั้น</button>
+                <button class="btn btn-outline-secondary btn-sm me-2 mb-2">กางเกงสกินนี่</button>
+                <button class="btn btn-outline-secondary btn-sm me-2 mb-2">เสื้อกันหนาว</button>
+                <button class="btn btn-outline-secondary btn-sm me-2 mb-2">รองเท้า</button>
+            </div>
+
+            <h5 class="fw-bold mb-3 ms-2 text-dark">สินค้าที่ผู้คนค้นหา</h5>
+            <div class="d-flex flex-wrap ms-2">
+                <button class="btn btn-outline-secondary btn-sm me-2 mb-2">กางเกงยีนส์ผู้ชาย</button>
+                <button class="btn btn-outline-secondary btn-sm me-2 mb-2">กระโปรง</button>
+                <button class="btn btn-outline-secondary btn-sm me-2 mb-2">กางเกง</button>
+                <button class="btn btn-outline-secondary btn-sm me-2 mb-2">หมวก</button>
+                <button class="btn btn-outline-secondary btn-sm me-2 mb-2">เสื้อ</button>
+            </div>
+
+        </div>
+    </div>
+    <footer id="social" class="py-4 bg-white border-top">
+        <div class="container text-center">
+            <p class="mb-2 fw-bold">ติดตามเราบนโซเชียลมีเดีย!</p>
+            <div class="social-icons">
+                <a href="#" class="text-dark mx-2"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-dark mx-2"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-dark mx-2"><i class="bi bi-twitter"></i></a>
+                <a href="https://www.pim.ac.th/" class="text-dark mx-2 fw-bold">PIM</a>
+            </div>
+            <p class="text-muted mt-3 mb-0"><small>&copy; 2025 My Clothing Shop. All Rights Reserved.</small></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>

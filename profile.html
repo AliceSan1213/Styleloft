@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>บัญชีของฉัน - StyleLoft</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">👕 StyleLoft</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Boy.html">Boy</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Girl.html">Girl</a></li>
+                    <li class="nav-item"><a class="nav-link" href="exclusive.html">Exclusive Reserve</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownLang" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-globe"></i> Thai
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark" aria-labelledby="navbarDropdownLang">
+                            <li><a class="dropdown-item active" href="#" data-lang="th">🇹🇭 ไทย (Thai)</a></li>
+                            <li><a class="dropdown-item" href="#" data-lang="en">🇺🇸 English (English)</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSearch" aria-controls="offcanvasSearch">
+                            <i class="bi bi-search"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item position-relative"> 
+                        <a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCart" aria-controls="offcanvasCart">
+                            <i class="bi bi-cart"></i>
+                        </a>
+                        <span id="cart-item-count-badge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none" style="font-size: 0.6em;">0</span>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="profileDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-person-circle"></i>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark" aria-labelledby="profileDropdown">
+                            <li><a class="dropdown-item" href="profile.html">บัญชีของฉัน (My Account)</a></li>
+                            <li><hr class="dropdown-divider" style="border-color: #495057;"></li>
+                            <li><a class="dropdown-item" href="login.html">ออกจากระบบ (Logout)</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-5">
+        <div class="row">
+            <div class="col-md-3">
+                <div class="list-group">
+                    <a href="#" class="list-group-item list-group-item-action active" aria-current="true">
+                        <i class="bi bi-person-fill me-2"></i> ข้อมูลบัญชี
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <i class="bi bi-box-seam me-2"></i> ประวัติการสั่งซื้อ
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <i class="bi bi-heart-fill me-2"></i> รายการโปรด (Wishlist)
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <i class="bi bi-geo-alt-fill me-2"></i> ที่อยู่จัดส่ง
+                    </a>
+                    <a href="login.html" class="list-group-item list-group-item-action text-danger">
+                        <i class="bi bi-box-arrow-right me-2"></i> ออกจากระบบ
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-9">
+                <div class="p-4" style="background-color: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+                    <h2 class="fw-bold mb-4">ข้อมูลบัญชี</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="profileName" class="form-label fw-semibold">ชื่อ-นามสกุล</label>
+                            <input type="text" class="form-control" id="profileName" value="Kittipoom Saranyanon" style="height: 48px;">
+                        </div>
+                        <div class="mb-3">
+                            <label for="profileEmail" class="form-label fw-semibold">อีเมล</label>
+                            <input type="email" class="form-control" id="profileEmail" value="kittipoom.sara@example.com" style="height: 48px;">
+                        </div>
+                        <hr class="my-4">
+                        <h5 class="fw-bold mb-3">เปลี่ยนรหัสผ่าน</h5>
+                        <div class="mb-3">
+                            <label for="profilePasswordOld" class="form-label fw-semibold">รหัสผ่านเก่า</label>
+                            <input type="password" class="form-control" id="profilePasswordOld" style="height: 48px;">
+                        </div>
+                         <div class="mb-3">
+                            <label for="profilePasswordNew" class="form-label fw-semibold">รหัสผ่านใหม่</label>
+                            <input type="password" class="form-control" id="profilePasswordNew" style="height: 48px;">
+                        </div>
+                        <button type="submit" class="btn btn-dark fw-bold" style="background-color: #343a40;">บันทึกการเปลี่ยนแปลง</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer id="social" class="py-4 bg-white border-top">
+        <div class="container text-center">
+            <p class="mb-2 fw-bold">ติดตามเราบนโซเชียลมีเดีย!</p>
+            <div class="social-icons">
+                <a href="#" class="text-dark mx-2"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-dark mx-2"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-dark mx-2"><i class="bi bi-twitter"></i></a>
+                <a href="https://www.pim.ac.th/" class="text-dark mx-2 fw-bold">PIM</a>
+            </div>
+            <p class="text-muted mt-3 mb-0"><small>&copy; 2025 My Clothing Shop. All Rights Reserved.</small></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>

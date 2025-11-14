@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>หน้าแรก - StyleLof</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<body>
+ <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">👕 StyleLoft</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                <li class="nav-item"><a class="nav-link" href="Boy.html">Boy</a></li>
+                <li class="nav-item"><a class="nav-link" href="Girl.html">Girl</a></li>
+                <li class="nav-item"><a class="nav-link" href="exclusive.html">Exclusive Reserve</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+
+<li class="nav-item"><a class="nav-link" href="index.html#blog">Blog</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownLang" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-globe"></i> Thai
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark" aria-labelledby="navbarDropdownLang">
+                        <li><a class="dropdown-item active" href="#" data-lang="th">🇹🇭 ไทย (Thai)</a></li>
+                        <li><a class="dropdown-item" href="#" data-lang="en">🇺🇸 English (English)</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSearch" aria-controls="offcanvasSearch">
+                        <i class="bi bi-search"></i>
+                    </a>
+                </li>
+                <li class="nav-item position-relative"> 
+                    <a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCart" aria-controls="offcanvasCart">
+                        <i class="bi bi-cart"></i>
+                    </a>
+                    <span id="cart-item-count-badge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none" style="font-size: 0.6em;">0</span>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="profileDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <i class="bi bi-person-circle"></i>
+                    </a>
+                    <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark" aria-labelledby="profileDropdown">
+                        <li><a class="dropdown-item" href="login.html">เข้าสู่ระบบ (Login)</a></li>
+                        <li><a class="dropdown-item" href="register.html">สมัครสมาชิก (Register)</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+  <section id="home-carousel" class="carousel slide carousel-hero-height position-relative" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#home-carousel" data-bs-slide-to="0" class="active" aria-current="true"
+        aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#home-carousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#home-carousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner carousel-hero-height">
+
+      <div class="carousel-item active carousel-hero-height">
+        <div class="d-block w-100 home-slide-bg" style="background-image: url('Member5.png');"></div>
+
+        <div class="carousel-caption d-none d-md-block text-start" style="left: 10%; bottom: 25%;">
+          <h1 class="display-2 fw-bold text-white text-uppercase" style="font-size: 5.5vw; line-height: 1.1;">
+            WELCOME TO <br>
+            STYLE LOFT
+          </h1>
+          <a href="shop.html" class="btn btn-warning btn-lg mt-3 fw-semibold">SHOP NOW</a>
+        </div>
+      </div>
+
+      <div class="carousel-item carousel-hero-height">
+        <div class="d-block w-100 home-slide-bg" style="background-image: url('Banner2.png');"></div>
+
+        <div class="carousel-caption d-none d-md-block text-start" style="left: 10%; bottom: 25%;">
+          <h1 class="display-2 fw-bold text-white text-uppercase" style="font-size: 5.5vw; line-height: 1.1;">
+            DENIM DELUXE <br>
+            <span class="lead text-white d-block mt-2" style="font-size: 1.5vw;">FIND YOUR PERFECT PAIR.</span>
+          </h1>
+          <a href="shop.html" class="btn btn-warning btn-lg mt-3 fw-semibold">SHOP NOW</a>
+        </div>
+      </div>
+
+      <div class="carousel-item carousel-hero-height">
+        <div class="d-block w-100 home-slide-bg" style="background-image: url('Banner3.png');"></div>
+
+        <div class="carousel-caption d-none d-md-block text-start" style="left: 10%; bottom: 25%;">
+          <h1 class="display-2 fw-bold text-white text-uppercase" style="font-size: 5.5vw; line-height: 1.1;">
+            LEVEL UP YOUR LOOK <br>
+            <span class="lead text-white d-block mt-2" style="font-size: 1.5vw;">FREEDOM IS YOUR BEST STYLE</span>
+          </h1>
+          <a href="shop.html" class="btn btn-warning btn-lg mt-3 fw-semibold">SHOP NOW</a>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#home-carousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#home-carousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </section>
+
+  <section id="category" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-4">สินค้าตามหมวดหมู่</h2>
+
+      <div class="category-scroll-container">
+        <div class="category-item"> <img src="img1/เสื้อยืด.png" class="img-fluid mb-2" alt="เสื้อยืด">
+          <p>เสื้อยืด</p>
+        </div>
+        <div class="category-item"> <img src="img1/เสื้อฮู้ด.jpg" class="img-fluid mb-2" alt="เสื้อฮู้ด">
+          <p>เสื้อฮู้ด</p>
+        </div>
+        <div class="category-item"> <img src="img1/กางเกงยีนส์.jpg" class="img-fluid mb-2" alt="กางเกงยีนส์">
+          <p>กางเกงยีนส์</p>
+        </div>
+        <div class="category-item"> <img src="img1/กางเกงขาสั้น.jpg" class="img-fluid mb-2" alt="กางเกงขาสั้น">
+          <p>กางเกงขาสั้น</p>
+        </div>
+        <div class="category-item"> <img src="img1/รองเท้า.jpg" class="img-fluid mb-2" alt="รองเท้า">
+          <p>รองเท้า</p>
+        </div>
+        <div class="category-item"> <img src="img1/กระเป๋า.jpg" class="img-fluid mb-2" alt="กระเป๋า">
+          <p>กระเป๋า</p>
+        </div>
+        <div class="category-item"> <img src="img1/หมวก.jpg" class="img-fluid mb-2" alt="หมวก">
+          <p>หมวก</p>
+        </div>
+        <div class="category-item"> <img src="img1/ผู้ชาย.jpeg" class="img-fluid mb-2" alt="ผู้ชาย">
+          <p>ผู้ชาย</p>
+        </div>
+        <div class="category-item"> <img src="img1/ผู้หญิง.jpg" class="img-fluid mb-2" alt="ผู้หญิง">
+          <p>ผู้หญิง</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="best-sellers" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-4">สินค้าขายดีประจำสัปดาห์</h2>
+      <div class="row g-4">
+        
+        <div class="col-md-3">
+          <div class="card product-card" data-product-id="bs1" data-product-name="เสื้อยืด" data-product-price="250"
+            data-product-image="img2/เสื้อยืด1.jpg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+            </div>
+            <img src="img2/เสื้อยืด1.jpg" class="card-img-top" alt="เสื้อยืด">
+            <div class="card-body">
+              <div class="discount-badge">-28%</div>
+              <h5 class="card-title">เสื้อยืด</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i> 5.0
+                </span>
+                <span class="sold-count"> • ขายแล้ว 1200</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿250</span>
+                <span class="price-original"><del>฿350</del></span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-md-3">
+          <div class="card product-card" 
+               data-product-id="bs2" 
+               data-product-name="เสื้อฮู้ด" 
+               data-product-price="390" 
+               data-product-image="img1/เสื้อฮู้ด.jpg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+              </div>
+            <img src="img1/เสื้อฮู้ด.jpg" class="card-img-top" alt="เสื้อฮู้ด">
+            <div class="card-body">
+              <div class="discount-badge">-20%</div>
+              <h5 class="card-title">เสื้อฮู้ด</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5
+                </span>
+                <span class="sold-count"> • ขายแล้ว 890</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿390</span>
+                <span class="price-original"><del>฿490</del></span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card" 
+               data-product-id="bs3" 
+               data-product-name="กางเกงยีนส์" 
+               data-product-price="550" 
+               data-product-image="img1/กางเกงยีนส์.jpg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+            </div>
+            <img src="img1/กางเกงยีนส์.jpg" class="card-img-top" alt="กางเกงยีนส์">
+            <div class="card-body">
+              <div class="discount-badge">-15%</div>
+              <h5 class="card-title">กางเกงยีนส์</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star"></i> 4.0
+                </span>
+                <span class="sold-count"> • ขายแล้ว 650</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿550</span>
+                <span class="price-original"><del>฿650</del></span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card" 
+               data-product-id="bs4" 
+               data-product-name="รองเท้าผ้าใบ" 
+               data-product-price="690" 
+               data-product-image="img1/รองเท้า.jpg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+            </div>
+            <img src="img1/รองเท้า.jpg" class="card-img-top" alt="รองเท้าผ้าใบ">
+            <div class="card-body">
+              <div class="discount-badge">-8%</div>
+              <h5 class="card-title">รองเท้าผ้าใบ</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-half"></i><i class="bi bi-star"></i> 3.5
+                </span>
+                <span class="sold-count"> • ขายแล้ว 750</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿690</span>
+                <span class="price-original"><del>฿750</del></span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card" 
+               data-product-id="bs5" 
+               data-product-name="กางเกงขาสั้น" 
+               data-product-price="300" 
+               data-product-image="img1/กางเกงขาสั้น.jpg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+            </div>
+            <img src="img1/กางเกงขาสั้น.jpg" class="card-img-top" alt="กางเกงขาสั้น">
+            <div class="card-body">
+              <div class="discount-badge">-25%</div>
+              <h5 class="card-title">กางเกงขาสั้น</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5
+                </span>
+                <span class="sold-count"> • ขายแล้ว 400</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿300</span>
+                <span class="price-original"><del>฿400</del></span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card" 
+               data-product-id="bs6" 
+               data-product-name="เสื้อเชิ้ต" 
+               data-product-price="690" 
+               data-product-image="img1/เสื้อเชิ้ต.jpg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+            </div>
+            <img src="img1/เสื้อเชิ้ต.jpg" class="card-img-top" alt="เสื้อเชิ้ต">
+            <div class="card-body">
+              <div class="discount-badge">-22%</div>
+              <h5 class="card-title">เสื้อเชิ้ต</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star"></i> 4.0
+                </span>
+                <span class="sold-count"> • ขายแล้ว 890</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿690</span>
+                <span class="price-original"><del>฿890</del></span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card" 
+               data-product-id="bs7" 
+               data-product-name="แจ็คเก็ต" 
+               data-product-price="990" 
+               data-product-image="img1/แจ็คเก็ต.jpg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+            </div>
+            <img src="img1/แจ็คเก็ต.jpg" class="card-img-top" alt="แจ็คเก็ต">
+            <div class="card-body">
+              <div class="discount-badge">-17%</div>
+              <h5 class="card-title">แจ็คเก็ต</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-half"></i> 4.5
+                </span>
+                <span class="sold-count"> • ขายแล้ว 1200</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿990</span>
+                <span class="price-original"><del>฿1200</del></span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card" 
+               data-product-id="bs8" 
+               data-product-name="หมวก" 
+               data-product-price="200" 
+               data-product-image="img1/หมวก1.jpg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+            </div>
+            <img src="img1/หมวก1.jpg" class="card-img-top" alt="หมวก">
+            <div class="card-body">
+              <div class="discount-badge">-33%</div>
+              <h5 class="card-title">หมวก</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star"></i> 4.0
+                </span>
+                <span class="sold-count"> • ขายแล้ว 300</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿200</span>
+                <span class="price-original"><del>฿300</del></span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section id="exclusive-promo" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-5">ข้อเสนอสุดพิเศษ</h2>
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="promo-card">
+            <img src="img2/3.png" class="img-fluid rounded" alt="Member Deal ลด 40%">
+            <li class="nav-item"><a class="nav-link" href="exclusive.html">.</a></li>
+
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="promo-card">
+            <img src="img2/4.png" class="img-fluid rounded" alt="Free Gift กระเป๋าเดินทาง">
+            <li class="nav-item"><a class="nav-link" href="exclusive.html">.</a></li>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="new-arrivals" class="py-5 bg-white">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-4">สินค้าใหม่</h2>
+      <div class="row g-4">
+
+      <div class="col-md-3">
+          <div class="card product-card" 
+               data-product-id="na1" 
+               data-product-name="เสื้อยืด Oversize" 
+               data-product-price="180" 
+               data-product-image="img1/เสื้อยืด3.jpg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+              </div>
+            <img src="img1/เสื้อยืด3.jpg" class="card-img-top" alt="เสื้อยืด Oversize">
+            <div class="card-body">
+              <h5 class="card-title">เสื้อยืด Oversize</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-half"></i>
+                  4.9
+                </span>
+                <span class="sold-count"> • ขายแล้ว 100</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿180</span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card" 
+               data-product-id="na2" 
+               data-product-name="กางเกงคาร์โก้" 
+               data-product-price="129" 
+               data-product-image="img1/กางเกงคาร์โก้.jpg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+            </div>
+            <img src="img1/กางเกงคาร์โก้.jpg" class="card-img-top" alt="กางเกงคาร์โก้">
+            <div class="card-body">
+              <h5 class="card-title">กางเกงคาร์โก้</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-half"></i>
+                  4.9
+                </span>
+                <span class="sold-count"> • ขายแล้ว 100</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿129</span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card" 
+               data-product-id="na3" 
+               data-product-name="รองเท้าบู้ทหนัง" 
+               data-product-price="69" 
+               data-product-image="img1/รองเท้าบู้ท.jpg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+            </div>
+            <img src="img1/รองเท้าบู้ท.jpg" class="card-img-top" alt="รองเท้าบู้ทหนัง">
+            <div class="card-body">
+              <h5 class="card-title">รองเท้าบู้ทหนัง</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-half"></i>
+                  4.9
+                </span>
+                <span class="sold-count"> • ขายแล้ว 980</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿69</span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card" 
+               data-product-id="na4" 
+               data-product-name="เสื้อกันหนาว" 
+               data-product-price="69" 
+               data-product-image="img1/เสื้อกันหนาว.jpeg">
+            <div class="product-icons">
+              <a href="#" class="icon-link wishlist-icon"><i class="bi bi-heart"></i></a>
+            </div>
+            <img src="img1/เสื้อกันหนาว.jpeg" class="card-img-top" alt="เสื้อกันหนาว">
+            <div class="card-body">
+              <h5 class="card-title">เสื้อกันหนาว</h5>
+              <div class="product-meta">
+                <span class="rating-stars">
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-fill"></i>
+                  <i class="bi bi-star-half"></i>
+                  4.9
+                </span>
+                <span class="sold-count"> • ขายแล้ว 980</span>
+              </div>
+              <div class="price-container">
+                <span class="price-sale">฿69</span>
+              </div>
+              <button type="button" class="btn btn-dark w-100 mt-3 add-to-cart-btn">สั่งซื้อ</button>
+            </div>
+          </div>
+        </div>
+  </section>
+  <section id="features" class="py-5 bg-white">
+    <div class="container">
+      <p class="text-primary text-center fw-bold">FEATURES</p>
+      <h2 class="fw-bold text-center mb-5">Our Features & Services</h2>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="feature-item text-center p-4 shadow-sm rounded bg-light">
+            <i class="fas fa-truck feature-icon mb-3"></i>
+            <h3 class="fw-bold">Fast Delivery</h3>
+            <p>จัดส่งรวดเร็วทันใจทั่วประเทศ สั่งวันนี้ รอรับเองได้เลยภายใน 1-3 วันทำการ</p>
+            <a href="#" class="btn btn-warning mt-3">MORE</a>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-item text-center p-4 shadow-sm rounded bg-light">
+            <i class="fas fa-gem feature-icon mb-3"></i>
+            <h3 class="fw-bold">Inspired Design</h3>
+            <p>สินค้าดีไซน์ทันสมัย อัปเดตตลอดเวลาสินค้าใหม่ๆ ดีไซน์คิดสรรดีไซน์ที่ดีมีอาชีพ</p>
+            <a href="#" class="btn btn-warning mt-3">MORE</a>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="feature-item text-center p-4 shadow-sm rounded bg-light">
+            <i class="fas fa-heart feature-icon mb-3"></i>
+            <h3 class="fw-bold">Happy Customers</h3>
+            <p>บริการด้วยใจ พร้อมให้คำปรึกษา เปลี่ยน/คืนสินค้าได้ง่ายๆ หากไม่พอใจ</p>
+            <a href="#" class="btn btn-warning mt-3">MORE</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="testimonials" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-4">รีวิวจากลูกค้า</h2>
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="testimonial">
+            <img src="img1/คนที้่1.jpg" class="reviewer-avatar" alt="คุณสมบัติ แสง">
+            <p>"สินค้าคุณภาพดีมาก คุ้มค่าราคาจริง ๆ!"</p>
+            <p>- คุณสมบัติ แสง</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="testimonial">
+            <img src="img1/คนที่2.jpg" class="reviewer-avatar" alt="คุณปวีณา จิตติ">
+            <p>"บริการดีมาก ส่งเร็วทันใจ"</p>
+            <p>- คุณปวีณา จิตติ</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="testimonial">
+            <img src="img1/คนที่3.jpg" class="reviewer-avatar" alt="คุณสิรินทร์ รัตน์">
+            <p>"การเลือกสินค้าง่ายมาก ค้นหาสะดวก" </p>
+            <p>- คุณสิรินทร์ รัตน์</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="blog" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-4">บทความ</h2>
+      <div class="row g-4">
+        <div class="col-md-3">
+          <div class="blog-post">
+            <img src="img1/image.png" class="img-fluid" alt="Blog 1">
+            <h5>5 เคล็ดลับการเลือกซื้อเสื้อผ้า</h5>
+            <p>เรียนรู้วิธีการเลือกเสื้อผ้าอย่างมืออาชีพ</p>
+
+            <a href="https://thanaplus.com/%E0%B9%80%E0%B8%84%E0%B8%A5%E0%B9%87%E0%B8%94%E0%B8%A5%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%A5%E0%B8%B7%E0%B8%AD%E0%B8%81%E0%B8%8B%E0%B8%B7%E0%B9%89%E0%B8%AD%E0%B9%80%E0%B8%AA%E0%B8%B7%E0%B9%89%E0%B8%AD/"
+              target="_blank" class="btn btn-outline-primary">อ่านเพิ่มเติม</a>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="blog-post">
+            <img src="img1/เทรนด์แฟชั่นปี 2025.png" class="img-fluid" alt="Blog 2">
+            <h5>เทรนด์แฟชั่นปี 2025</h5>
+            <p>อัพเดตเทรนด์ที่ไม่ควรพลาดในปีนี้</p>
+            <a href="https://www.ktc.co.th/article/shopping/fashion/women-intrend" target="_blank"
+              class="btn btn-outline-primary">อ่านเพิ่มเติม</a>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="blog-post">
+            <img src="img1/วิธีการดูแลเสื้อผ้าอย่างถูกวิธี.jpg" class="img-fluid" alt="Blog 3">
+            <h5>วิธีการดูแลเสื้อผ้าอย่างถูกวิธี</h5>
+            <p>การดูแลรักษาเสื้อผ้าให้คงทน</p>
+
+            <a href="https://www.beko.com/th-th/Blog/know-how/clothing-care" target="_blank"
+              class="btn btn-outline-primary">อ่านเพิ่มเติม</a>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="blog-post">
+            <img src="img1/แฟชั่นจากทั่วโลก.png" class="img-fluid" alt="Blog 4">
+            <h5>แฟชั่นจากทั่วโลก</h5>
+            <p>เจาะลึกการออกแบบเสื้อผ้าในแต่ละประเทศ</p>
+            <a href="https://www.ktc.co.th/en/article/travel-guide/europe/milan-fashion" target="_blank"
+              class="btn btn-outline-primary">อ่านเพิ่มเติม</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="exclusive-promo" class="py-5">
+    </section>
+    <section id="new-arrivals" class="py-5 bg-white">
+    </section>
+    <section id="features" class="py-5 bg-white">
+    </section>
+    <section id="testimonials" class="py-5">
+    </section>
+    <section id="blog" class="py-5 bg-light">
+    </section>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasCart" aria-labelledby="offcanvasCartLabel">
+      <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold" id="offcanvasCartLabel">ตะกร้าสินค้า</h5>
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column">
+
+        <div id="offcanvas-cart-items" class="flex-grow-1">
+          <p class="text-muted text-center mt-5" id="empty-cart-message">ตะกร้าสินค้าของคุณว่างเปล่า</p>
+        </div>
+
+        <div id="offcanvas-cart-summary" class="mt-3 border-top pt-3 d-none">
+          <div class="d-flex justify-content-between mb-2">
+            <span class="small fw-semibold">รวมราคาสินค้า</span>
+            <span class="small fw-semibold" id="cart-subtotal">฿0</span>
+          </div>
+
+          <a href="checkout.html" id="checkout-button"
+            class="btn btn-warning w-100 fw-bold mt-2">ยืนยืนไปหน้าชำระเงิน</a>
+        </div>
+      </div>
+    </div>
+
+   <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasSearch" aria-labelledby="offcanvasSearchLabel">
+
+        <div class="offcanvas-header justify-content-end">
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"
+                style="font-size: 1.5rem;"></button>
+        </div>
+
+        <div class="offcanvas-body search-body-content">
+
+            <div class="input-group mb-5 p-4" style="background-color: #f0f0f0; border-radius: 20px;">
+                <i class="bi bi-search fs-4 text-muted me-3"></i>
+                <input type="text" class="form-control border-0 bg-transparent fs-4 p-0" placeholder="ค้นหา"
+                    aria-label="Search"id="liveSearchInput">
+            </div>
+
+        <h5 class="fw-bold mb-3 ms-2 text-dark">คำค้นหายอดนิยม</h5>
+        <div class="d-flex flex-wrap mb-5 ms-2">
+          <button class="btn btn-outline-secondary btn-sm me-2 mb-2">เดรสสั้น</button>
+          <button class="btn btn-outline-secondary btn-sm me-2 mb-2">กางเกงสกินนี่</button>
+          <button class="btn btn-outline-secondary btn-sm me-2 mb-2">เสื้อกันหนาว</button>
+          <button class="btn btn-outline-secondary btn-sm me-2 mb-2">รองเท้า</button>
+        </div>
+
+        <h5 class="fw-bold mb-3 ms-2 text-dark">สินค้าที่ผู้คนค้นหา</h5>
+        <div class="d-flex flex-wrap ms-2">
+          <button class="btn btn-outline-secondary btn-sm me-2 mb-2">กางเกงยีนส์ผู้ชาย</button>
+          <button class="btn btn-outline-secondary btn-sm me-2 mb-2">กระโปรง</button>
+          <button class="btn btn-outline-secondary btn-sm me-2 mb-2">กางเกง</button>
+          <button class="btn btn-outline-secondary btn-sm me-2 mb-2">หมวก</button>
+          <button class="btn btn-outline-secondary btn-sm me-2 mb-2">เสื้อ</button>
+        </div>
+
+      </div>
+    </div>
+    <footer id="social" class="py-4 bg-white border-top">
+      <div class="container text-center">
+        <p class="mb-2 fw-bold">ติดตามเราบนโซเชียลมีเดีย!</p>
+        <div class="social-icons">
+          <a href="#" class="text-dark mx-2"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-dark mx-2"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-dark mx-2"><i class="bi bi-twitter"></i></a>
+          <a href="https://www.pim.ac.th/" class="text-dark mx-2 fw-bold">PIM</a>
+        </div>
+        <p class="text-muted mt-3 mb-0"><small>&copy; 2025 My Clothing Shop. All Rights Reserved.</small></p>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>

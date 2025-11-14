@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เกี่ยวกับเรา - StyleLoft</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  
+  <style>
+    .value-icon {
+      font-size: 3rem;
+      color: #ffd700; /* สีเหลืองแบรนด์ของคุณ */
+    }
+    .team-member-card {
+      background-color: #ffffff; /* เปลี่ยนเป็นพื้นหลังขาว */
+      border: none;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+      height: 100%; /* ทำให้การ์ดสูงเท่ากัน */
+    }
+    .team-member-card:hover {
+      transform: translateY(-5px);
+    }
+    .team-member-card .btn-dark {
+      background-color: #343a40 !important;
+      color: white !important;
+    }
+    .team-img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin: 0 auto;
+      border: 3px solid #fff;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+  </style>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">👕 StyleLoft</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+        <li class="nav-item"><a class="nav-link" href="Boy.html">Boy</a></li>
+        <li class="nav-item"><a class="nav-link" href="Girl.html">Girl</a></li>
+        <li class="nav-item"><a class="nav-link" href="exclusive.html">Exclusive Reserve</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#blog">Blog</a></li>
+        
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdownLang" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="bi bi-globe"></i> Thai
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark" aria-labelledby="navbarDropdownLang">
+                <li><a class="dropdown-item active" href="#" data-lang="th" data-key="nav_lang_th">🇹🇭 ไทย (Thai)</a></li>
+                <li><a class="dropdown-item" href="#" data-lang="en" data-key="nav_lang_en">🇺🇸 English (English)</a></li>
+            </ul>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasSearch" aria-controls="offcanvasSearch">
+                <i class="bi bi-search"></i>
+            </a>
+        </li>
+        <li class="nav-item position-relative"> 
+            <a class="nav-link" href="#" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCart" aria-controls="offcanvasCart">
+                <i class="bi bi-cart"></i>
+            </a>
+            <span id="cart-item-count-badge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger d-none" style="font-size: 0.6em;">0</span>
+        </li>
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="profileDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="bi bi-person-circle"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark" aria-labelledby="profileDropdown">
+                <li><a class="dropdown-item" href="login.html" data-key="nav_login">เข้าสู่ระบบ (Login)</a></li>
+                <li><a class="dropdown-item" href="register.html" data-key="nav_register">สมัครสมาชิก (Register)</a></li>
+            </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <section id="about-intro" class="py-5 bg-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="fw-bold display-5">We Are StyleLoft</h2>
+                    <p class="lead text-muted mt-3">
+                        เราไม่ใช่แค่ร้านขายเสื้อผ้า เราคือพื้นที่สำหรับคนที่เชื่อว่าแฟชั่นคือการแสดงตัวตน
+                        ภารกิจของเราคือการนำเสนอสไตล์ที่คัดสรรมาอย่างดี ในราคาที่จับต้องได้
+                        ผ่านประสบการณ์การช้อปปิ้งที่ไร้รอยต่อ
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="our-story" class="py-5">
+      <div class="container">
+          <div class="row align-items-center g-5">
+              <div class="col-lg-6">
+                  <img src="img1/เสื้อกันหนาว.jpeg" class="img-fluid rounded shadow-sm" alt="Our Style">
+              </div>
+              <div class="col-lg-6">
+                  <h2 class="fw-bold">Our Story</h2>
+                  <p class="text-muted lead">
+                      StyleLoft เริ่มต้นจากความหลงใหลในสไตล์ที่แตกต่าง
+                  </p>
+                  <p class="text-muted">
+                      เราออกเดินทางเพื่อรวบรวมเสื้อผ้าที่ไม่เพียงแต่ดูดี แต่ยังสวมใส่สบายและมีคุณภาพ
+                      เราเชื่อว่าทุกคนควรมีสิทธิ์ในการเข้าถึงแฟชั่นที่ยอดเยี่ยมโดยไม่ต้องจ่ายแพง 
+                      ภารกิจของเราคือการส่งมอบสไตล์ที่คัดสรรมาอย่างดีที่สุด ส่งตรงถึงหน้าประตูบ้านคุณ
+                  </p>
+              </div>
+          </div>
+      </div>
+    </section>
+
+    <section id="our-values" class="py-5 bg-light">
+      <div class="container">
+          <div class="text-center mb-5">
+              <h2 class="fw-bold">What We Stand For</h2>
+          </div>
+          <div class="row g-4">
+              <div class="col-md-4 text-center">
+                  <div class="value-icon mb-3"><i class="bi bi-gem"></i></div>
+                  <h4 class="fw-bold">คุณภาพที่คัดสรร</h4>
+                  <p class="text-muted px-3">เราเลือกผ้าที่ดีที่สุดและการตัดเย็บที่ทนทาน เพื่อให้คุณได้สวมใส่เสื้อผ้าที่ยอดเยี่ยมไปอีกนาน</p>
+              </div>
+              <div class="col-md-4 text-center">
+                  <div class="value-icon mb-3"><i class="bi bi-brightness-high"></i></div>
+                  <h4 class="fw-bold">สไตล์ที่นำเทรนด์</h4>
+                  <p class="text-muted px-3">ทีมงานของเราติดตามเทรนด์ทั่วโลก เพื่อนำเสนอสไตล์ที่ทันสมัยและไม่ซ้ำใคร</p>
+              </div>
+              <div class="col-md-4 text-center">
+                  <div class="value-icon mb-3"><i class="bi bi-truck"></i></div>
+                  <h4 class="fw-bold">บริการที่ประทับใจ</h4>
+                  <p class="text-muted px-3">ตั้งแต่การสั่งซื้อง่ายๆ ไปจนถึงการจัดส่งที่รวดเร็ว เรามุ่งมั่นเพื่อความสุขของคุณ</p>
+              </div>
+          </div>
+      </div>
+    </section>
+
+    <section id="team" class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">The Team Behind the Style</h2>
+                <p class="text-muted">ทีมงานเบื้องหลังความสำเร็จของเรา</p>
+            </div>
+
+            <div class="row row-cols-1 row-cols-md-3 row-cols-lg-5 g-4 justify-content-center">
+                <div class="col">
+                    <div class="team-member-card text-center p-4">
+                        <img src="Bank.jpg" class="team-img mb-3" alt="สมาชิกทีม 1">
+                        <h5 class="fw-bold mt-3">กิตติภูมิ สรัณยานนท์</h5>
+                        <p class="text-muted mb-3">6752100187</p>
+                        <a href="https://github.com/AliceSan1213" class="btn btn-dark btn-sm" target="_blank">Github</a>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="team-member-card text-center p-4">
+                        <img src="บอล.png" class="team-img mb-3" alt="สมาชิกทีม 2">
+                        <h5 class="fw-bold mt-3">วรพล พาทีเพราะ</h5>
+                        <p class="text-muted mb-3">6752100446</p>
+                        <a href="https://github.com/jxtyaka22546za" class="btn btn-dark btn-sm" target="_blank">Github</a>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="team-member-card text-center p-4">
+                        <img src="Member4.jpg" class="team-img mb-3" alt="สมาชิกทีม 3">
+                        <h5 class="fw-bold mt-3">ธนพล เพชรภิรมย์</h5>
+                        <p class="text-muted mb-3">6752100781</p>
+                        <a href="#" class="btn btn-dark btn-sm" target="_blank">Github</a>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="team-member-card text-center p-4">
+                        <img src="Member3.jpg" class="team-img mb-3" alt="สมาชิกทีม 4">
+                        <h5 class="fw-bold mt-3">นครินทร์ จินดากุล</h5>
+                        <p class="text-muted mb-3">6752101086</p>
+                        <a href="https://github.com/hornetFGAS" class="btn btn-dark btn-sm" target="_blank">Github</a>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="team-member-card text-center p-4">
+                        <img src="Member1.jpg" class="team-img mb-3" alt="สมาชิกทีม 5">
+                        <h5 class="fw-bold mt-3">ศมกร รัฐพิทักษ์สันติ</h5>
+                        <p class="text-muted mb-3">6752100411</p>
+                        <a href="https://github.com/Samakorn167" class="btn btn-dark btn-sm" target="_blank">Github</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasCart" aria-labelledby="offcanvasCartLabel">
+    <div class="offcanvas-header border-bottom">
+      <h5 class="offcanvas-title fw-bold" id="offcanvasCartLabel" data-key="cart_title">ตะกร้าสินค้า</h5>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+        <div id="offcanvas-cart-items" class="flex-grow-1">
+            <p class="text-muted text-center mt-5" id="empty-cart-message" data-key="cart_empty">ตะกร้าสินค้าของคุณว่างเปล่า</p>
+        </div>
+        <div id="offcanvas-cart-summary" class="mt-3 border-top pt-3 d-none">
+            <div class="d-flex justify-content-between mb-2">
+                <span class="small fw-semibold" data-key="cart_subtotal">รวมราคาสินค้า</span>
+                <span class="small fw-semibold" id="cart-subtotal">฿0</span>
+            </div>
+            <a href="checkout.html" id="checkout-button" class="btn btn-warning w-100 fw-bold mt-2" data-key="cart_checkout_btn">ยืนยืนไปหน้าชำระเงิน</a>
+        </div>
+    </div>
+  </div>
+
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasSearch" aria-labelledby="offcanvasSearchLabel">
+    <div class="offcanvas-header justify-content-end">
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close" style="font-size: 1.5rem;"></button>
+    </div>
+    <div class="offcanvas-body search-body-content">
+        <div class="input-group mb-5 p-4" style="background-color: #f0f0f0; border-radius: 20px;">
+            <i class="bi bi-search fs-4 text-muted me-3"></i>
+            <input type="text" class="form-control border-0 bg-transparent fs-4 p-0" placeholder="ค้นหา" aria-label="Search" id="liveSearchInput" data-key="search_placeholder">
+        </div>
+        <h5 class="fw-bold mb-3 ms-2 text-dark">คำค้นหายอดนิยม</h5>
+        <div class="d-flex flex-wrap mb-5 ms-2">
+            <button class="btn btn-outline-secondary btn-sm me-2 mb-2">เดรสสั้น</button>
+            <button class="btn btn-outline-secondary btn-sm me-2 mb-2">กางเกงสกินนี่</button>
+        </div>
+        <h5 class="fw-bold mb-3 ms-2 text-dark">สินค้าที่ผู้คนค้นหา</h5>
+        <div class="d-flex flex-wrap ms-2">
+            <button class="btn btn-outline-secondary btn-sm me-2 mb-2">กางเกงยีนส์ผู้ชาย</button>
+            <button class="btn btn-outline-secondary btn-sm me-2 mb-2">กระโปรง</button>
+        </div>
+    </div>
+</div>
+
+ <footer id="social" class="py-4 bg-white border-top">
+        <div class="container text-center">
+            <p class="mb-2 fw-bold">ติดตามเราบนโซเชียลมีเดีย!</p>
+            <div class="social-icons">
+                <a href="#" class="text-dark mx-2"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-dark mx-2"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-dark mx-2"><i class="bi bi-twitter"></i></a>
+                <a href="https://www.pim.ac.th/" class="text-dark mx-2 fw-bold">PIM</a>
+            </div>
+            <p class="text-muted mt-3 mb-0"><small>&copy; 2025 My Clothing Shop. All Rights Reserved.</small></p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
